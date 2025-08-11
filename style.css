@@ -184,9 +184,9 @@ section {
     z-index: 10;
 }
 
-.image-1 { background-image: url('/your-photo-2.PNG'); top: 0; left: 0; }
-.image-2 { background-image: url('/your-photo-3.PNG'); top: 20%; right: 0; z-index: 2; }
-.image-3 { background-image: url('/your-photo-4.PNG'); top: 45%; left: 15%; }
+.image-1 { background-image: url('your-photo-2.PNG'); top: 0; left: 0; }
+.image-2 { background-image: url('your-photo-3.PNG'); top: 20%; right: 0; z-index: 2; }
+.image-3 { background-image: url('your-photo-4.PNG'); top: 45%; left: 15%; }
 
 /* بخش تخصص‌ها */
 .expertise-section {
